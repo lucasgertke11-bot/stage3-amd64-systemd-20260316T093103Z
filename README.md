@@ -12,18 +12,16 @@ Arquivo base do Gentoo Linux para instalação com systemd.
 
 ## Download do Stage3
 
-⚠️ **Importante:** Devido ao limite de 100MB do GitHub, o arquivo `.tar.xz` principal não está incluso neste repositório.
+⚠️ **Importante:** Devido ao limite de 100MB do GitHub, o arquivo `.tar.xz` principal não está incluso diretamente neste repositório.
 
-**Opção 1 - GitHub Releases (Recomendado):**
-1. Acesse a página do projeto no GitHub
-2. Vá em **Releases** → **Create new release**
-3. Faça upload do arquivo `stage3-amd64-systemd-20260316T093103Z.tar.xz`
-4. Use o link do release no seu instalador
+## Download do Stage3
 
-**Opção 2 - Download Direto:**
+**Link direto (via Release):**
 ```bash
-wget https://distfiles.gentoo.org/releases/amd64/autobuilds/20260316T093103Z/stage3-amd64-systemd-20260316T093103Z.tar.xz
+wget https://github.com/lucasgertke11-bot/stage3-amd64-systemd-20260316T093103Z/releases/download/v1.0.0/stage3-amd64-systemd-20260316T093103Z.tar.xz
 ```
+
+Ou baixe manualmente em: https://github.com/lucasgertke11-bot/stage3-amd64-systemd-20260316T093103Z/releases/tag/v1.0.0
 
 ## Como o Calamares Usa Este Arquivo
 
